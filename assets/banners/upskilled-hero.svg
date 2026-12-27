@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Upskilled LMS Gold Horizon Hero Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17120A"/>
+      <stop offset="55%" stop-color="#1E170B"/>
+      <stop offset="100%" stop-color="#0B1F1B"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="88%" cy="78%" r="44%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="380" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#amberGlow)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#emeraldGlow)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="#F59E0B" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Left Editorial Copy -->
+  <rect x="56" y="48" width="214" height="28" rx="14" fill="#291F0D" stroke="#FBBF24" stroke-opacity="0.55"/>
+  <text x="163" y="67" text-anchor="middle" fill="#FDE68A" font-family="Georgia, serif" font-size="12" font-weight="600" letter-spacing="0.8">GOLD HORIZON · EDTECH AI</text>
+
+  <text x="56" y="140" fill="#FFFBEB" font-family="Georgia, serif" font-size="52" font-weight="700" letter-spacing="-0.8">Upskilled LMS</text>
+  <text x="56" y="182" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600">AI Course Builder &amp; Adaptive Voice Roleplay</text>
+  <text x="56" y="218" fill="#D6D3D1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5">Turning static enterprise PDFs and slides into interactive</text>
+  <text x="56" y="240" fill="#D6D3D1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5">courses — and letting learners practice live with AI.</text>
+
+  <!-- Left Pills -->
+  <rect x="56" y="274" width="142" height="34" rx="8" fill="#1F2925" stroke="#10B981" stroke-opacity="0.55"/>
+  <text x="127" y="296" text-anchor="middle" fill="#6EE7B7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">29 Verified Commits</text>
+
+  <rect x="210" y="274" width="154" height="34" rx="8" fill="#291F0D" stroke="#F59E0B" stroke-opacity="0.55"/>
+  <text x="287" y="296" text-anchor="middle" fill="#FDE68A" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">AWS Transcribe STT</text>
+
+  <rect x="376" y="274" width="166" height="34" rx="8" fill="#1C1917" stroke="#A8A29E" stroke-opacity="0.4"/>
+  <text x="459" y="296" text-anchor="middle" fill="#E7E5E4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">Vue 3 · Frappe · Bedrock</text>
+
+  <!-- Right Floating Simulation Card -->
+  <rect x="690" y="54" width="454" height="272" rx="18" fill="#1C170F" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.4"/>
+  <rect x="690" y="54" width="454" height="4" rx="2" fill="url(#goldBar)"/>
+  <circle cx="718" cy="84" r="5" fill="#10B981"/>
+  <text x="732" y="88" fill="#6EE7B7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">ADAPTIVE ROLEPLAY · LIVE SESSION</text>
+
+  <!-- Bubble 1 -->
+  <rect x="716" y="108" width="320" height="48" rx="12" fill="#292218" stroke="#78716C" stroke-opacity="0.35"/>
+  <text x="732" y="128" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">AI PERSONA (DYNAMIC)</text>
+  <text x="732" y="145" fill="#F5F5F4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">How would you handle a delayed rollout?</text>
+
+  <!-- Bubble 2 -->
+  <rect x="794" y="168" width="324" height="48" rx="12" fill="#0F2C24" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="810" y="188" fill="#6EE7B7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">LEARNER · VOICE (AWS TRANSCRIBE)</text>
+  <text x="810" y="205" fill="#ECFDF5" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">I would communicate impact and phase delivery...</text>
+
+  <!-- Coaching Hint -->
+  <rect x="716" y="232" width="402" height="70" rx="12" fill="#271E0C" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="732" y="255" fill="#FBBF24" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">ASK AI · CURRICULUM EVALUATION</text>
+  <text x="732" y="275" fill="#FEF3C7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Strong stakeholder framing. Tip: quantify timeline</text>
+  <text x="732" y="292" fill="#FEF3C7" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">buffers using Module 3 risk mitigation steps.</text>
+
+  <text x="56" y="346" fill="#78716C" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Conceptual illustrative UI preview · Built on Frappe Learning v15</text>
+</svg>
