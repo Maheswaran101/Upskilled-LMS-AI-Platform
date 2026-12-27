@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="AI Roleplay Adaptive Learning Workflow">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#17122B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="420" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="21" fill="none" stroke="#475569" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <text x="48" y="64" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9">ADAPTIVE AI ROLEPLAY WORKFLOW</text>
+  <text x="48" y="98" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="26" font-weight="700">Voice &amp; Text Roleplay Simulation Pipeline</text>
+
+  <g transform="translate(48,136)">
+    <rect width="204" height="190" rx="14" fill="#131C31" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="20" y="34" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">01 · CONTEXT</text>
+    <text x="20" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Curriculum Grounding</text>
+    <text x="20" y="94" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• User type &amp; lesson context</text>
+    <text x="20" y="118" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Dynamic character gen</text>
+    <text x="20" y="142" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Auto persona orchestrator</text>
+  </g>
+  <line x1="252" y1="231" x2="278" y2="231" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(284,136)">
+    <rect width="204" height="190" rx="14" fill="#131C31" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="20" y="34" fill="#7DD3FC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">02 · INPUT</text>
+    <text x="20" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Hybrid Voice / Text</text>
+    <text x="20" y="94" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Hardened prompt validation</text>
+    <text x="20" y="118" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• AWS Transcribe fallback</text>
+    <text x="20" y="142" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Assistant rate limiting</text>
+  </g>
+  <line x1="488" y1="231" x2="514" y2="231" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(520,136)">
+    <rect width="204" height="190" rx="14" fill="#1A1538" stroke="#A855F7" stroke-opacity="0.55"/>
+    <text x="20" y="34" fill="#D8B4FE" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">03 · ADAPTIVE AI</text>
+    <text x="20" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Role-Play + Ask AI</text>
+    <text x="20" y="94" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• 2-way Bedrock sync</text>
+    <text x="20" y="118" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Guided coaching hints</text>
+    <text x="20" y="142" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Dynamic turn simulation</text>
+  </g>
+  <line x1="724" y1="231" x2="750" y2="231" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(756,136)">
+    <rect width="194" height="190" rx="14" fill="#10202C" stroke="#2DD4BF" stroke-opacity="0.5"/>
+    <text x="20" y="34" fill="#5EEAD4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">04 · EVALUATE</text>
+    <text x="20" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Scored Feedback</text>
+    <text x="20" y="94" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Rubric-based scoring</text>
+    <text x="20" y="118" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Strengths &amp; gaps summary</text>
+    <text x="20" y="142" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Next-step recommendations</text>
+  </g>
+  <line x1="950" y1="231" x2="976" y2="231" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(982,136)">
+    <rect width="170" height="190" rx="14" fill="#131C31" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="20" y="34" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">05 · PERSIST</text>
+    <text x="20" y="62" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Session Store</text>
+    <text x="20" y="94" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• AI Roleplay Session</text>
+    <text x="20" y="118" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Quick-tour progress</text>
+    <text x="20" y="142" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">• Backfill-safe schema</text>
+  </g>
+
+  <rect x="48" y="356" width="1104" height="4" rx="2" fill="url(#accent)"/>
+  <text x="600" y="392" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Conceptual portfolio diagram — derived from read-only architectural review of Upskilled LMS v2.</text>
+</svg>

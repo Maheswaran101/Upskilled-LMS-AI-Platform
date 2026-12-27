@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="AI Course Builder Document Intelligence Pipeline">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0D192B"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="400" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="21" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <text x="48" y="62" fill="#7DD3FC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9">AI COURSE BUILDER ENGINE</text>
+  <text x="48" y="96" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="26" font-weight="700">Document Intelligence to Interactive LMS Course</text>
+
+  <g transform="translate(48,140)">
+    <rect width="248" height="190" rx="14" fill="#131C31" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="22" y="34" fill="#38BDF8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">INPUT DOCUMENTS</text>
+    <text x="22" y="64" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Multi-Format Ingestion</text>
+    <text x="22" y="98" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• PDF (PyMuPDF spatial layout)</text>
+    <text x="22" y="122" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• PPTX (native shape walker)</text>
+    <text x="22" y="146" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• DOCX · HTML · Markdown</text>
+    <text x="22" y="170" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Scanned PDF / Images (OCR)</text>
+  </g>
+  <line x1="296" y1="235" x2="328" y2="235" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(334,140)">
+    <rect width="256" height="190" rx="14" fill="#161C38" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="22" y="34" fill="#A5B4FC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">STRUCTURAL PARSING</text>
+    <text x="22" y="64" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Universal Block AST</text>
+    <text x="22" y="98" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Recurring header suppression</text>
+    <text x="22" y="122" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• SHA-256 media deduplication</text>
+    <text x="22" y="146" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Tables, callouts &amp; steppers</text>
+    <text x="22" y="170" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Intermediate AST schema</text>
+  </g>
+  <line x1="590" y1="235" x2="622" y2="235" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(628,140)">
+    <rect width="250" height="190" rx="14" fill="#1A1538" stroke="#A855F7" stroke-opacity="0.5"/>
+    <text x="22" y="34" fill="#D8B4FE" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">SERVERLESS AI</text>
+    <text x="22" y="64" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Bedrock Synthesis</text>
+    <text x="22" y="98" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• 9-stage course state machine</text>
+    <text x="22" y="122" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Selective module regeneration</text>
+    <text x="22" y="146" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Checkpoint quiz generation</text>
+    <text x="22" y="170" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• SQS batch item failure retries</text>
+  </g>
+  <line x1="878" y1="235" x2="910" y2="235" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g transform="translate(916,140)">
+    <rect width="236" height="190" rx="14" fill="#10202C" stroke="#2DD4BF" stroke-opacity="0.5"/>
+    <text x="22" y="34" fill="#5EEAD4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">OUTPUT EXPERIENCE</text>
+    <text x="22" y="64" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="15.5" font-weight="700">Interactive Course</text>
+    <text x="22" y="98" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Modules, chapters &amp; lessons</text>
+    <text x="22" y="122" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Reactive Vue 3 renderer</text>
+    <text x="22" y="146" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Embedded quizzes &amp; tracking</text>
+    <text x="22" y="170" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• Linked AI Roleplay practice</text>
+  </g>
+</svg>

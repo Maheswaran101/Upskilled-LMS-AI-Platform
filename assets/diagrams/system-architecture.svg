@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Upskilled LMS AI Platform Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#14132B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="540" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="538" rx="21" fill="none" stroke="#334155" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <rect x="48" y="36" width="196" height="28" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="146" y="55" text-anchor="middle" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">SYSTEM ARCHITECTURE</text>
+  <text x="48" y="96" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="28" font-weight="700">Upskilled LMS — AI Learning &amp; Serverless Architecture</text>
+  <text x="48" y="120" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14">Frappe Learning v15 + Vue 3 SPA extended with AI Course Builder, Adaptive AI Roleplay, and AWS SQS/Lambda pipelines.</text>
+
+  <!-- Frontend -->
+  <rect x="48" y="160" width="230" height="170" rx="14" fill="#131C31" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="163" y="190" text-anchor="middle" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">PRESENTATION</text>
+  <text x="163" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">Vue 3 + Vite SPA</text>
+  <text x="163" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Frappe UI · Tailwind CSS</text>
+  <text x="163" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">AI Roleplay (Gold Horizon)</text>
+  <text x="163" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Universal Block Renderer</text>
+  <text x="163" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Socket.IO Real-Time</text>
+
+  <!-- Core API -->
+  <rect x="320" y="160" width="265" height="170" rx="14" fill="#161C38" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <rect x="320" y="160" width="265" height="3.5" rx="2" fill="url(#accent)"/>
+  <text x="452" y="190" text-anchor="middle" fill="#7DD3FC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">CORE LMS BACKEND</text>
+  <text x="452" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">Frappe Framework v15</text>
+  <text x="452" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Python · MariaDB · Redis Queue</text>
+  <text x="452" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Roleplay Orchestrator &amp; Sessions</text>
+  <text x="452" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Document Spatial Parser (AST)</text>
+  <text x="452" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">PyMuPDF · PPTX · DOCX · BS4</text>
+
+  <!-- Async AWS -->
+  <rect x="627" y="160" width="265" height="170" rx="14" fill="#19163B" stroke="#A855F7" stroke-opacity="0.5"/>
+  <text x="759" y="190" text-anchor="middle" fill="#D8B4FE" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">SERVERLESS CONSUMERS</text>
+  <text x="759" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">SQS + AWS Lambda</text>
+  <text x="759" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Python 3.12 · DLQ Retries</text>
+  <text x="759" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Course Builder (9-Stage Pipeline)</text>
+  <text x="759" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Doubt Solver Agent</text>
+  <text x="759" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Automated Quiz Grader</text>
+
+  <!-- AWS AI Services -->
+  <rect x="934" y="160" width="218" height="170" rx="14" fill="#10202C" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <text x="1043" y="190" text-anchor="middle" fill="#5EEAD4" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">AWS AI &amp; OPS</text>
+  <text x="1043" y="216" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">Bedrock &amp; Voice</text>
+  <text x="1043" y="242" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Claude 3.5 Sonnet</text>
+  <text x="1043" y="264" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Amazon Nova Lite</text>
+  <text x="1043" y="284" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">AWS Transcribe (Hybrid STT)</text>
+  <text x="1043" y="304" text-anchor="middle" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5">Secrets Manager · CloudWatch</text>
+
+  <!-- Arrows -->
+  <line x1="278" y1="245" x2="316" y2="245" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="585" y1="245" x2="623" y2="245" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <line x1="892" y1="245" x2="930" y2="245" stroke="#2DD4BF" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <!-- Highlight Strip -->
+  <rect x="48" y="366" width="1104" height="126" rx="16" fill="#0F172A" stroke="#334155"/>
+  <rect x="48" y="366" width="1104" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="76" y="400" fill="#FCD34D" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">KEY PERSONAL CONTRIBUTION AREA — AI ROLEPLAY &amp; ADAPTIVE LEARNING</text>
+  <text x="76" y="430" fill="#E2E8F0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13.5">• Adaptive Mode (Role-Play + Ask AI) with rate limiting &amp; Gold Horizon dark-theme UI</text>
+  <text x="76" y="456" fill="#E2E8F0" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13.5">• Dynamic persona generation, automatic persona orchestrator &amp; AWS Transcribe hybrid STT fallback</text>
+  <text x="76" y="482" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5">• 2-way Amazon Bedrock sync, curriculum-grounded evaluation, session persistence &amp; Docker/Socket.IO reliability</text>
+</svg>
